@@ -1,10 +1,9 @@
-Bem vindo ao Projeto de Aprendizagem de IA!
+# Projeto de Aprendizagem - IA 2015/1 - UFES
 
-Somos mestrandos da UFES, turma 2015/1 cursando a matéria de Inteligência Artificial.
+Questão de investigação: **Como identificar o momento de ir ao médico?**
 
 Componentes do grupo:
 * Euler Campos Barros
 * João Rafael Nicola
 
-Questão de investigação:
-* Como identificar o momento de ir ao médico?
+Acompanhe a evolução desse projeto na nossa [wiki](https://drive.google.com/folderview?id=0B_5FXECrocLxfkVkNmgyazhSQmlJTGU3ZmtxUURnMXJSOFFvMmV3dTlLcUk3NDVNTTJuOTA&usp=sharing).
